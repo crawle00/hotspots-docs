@@ -49,6 +49,7 @@ nav:
       - Run locally: setup/local.md
       - Configuration: setup/configuration.md
   - AI:
+      - ai/index.md
       - Evaluation: ai/AI-EVAL.md
   - API:
       - Overview: api/index.md
